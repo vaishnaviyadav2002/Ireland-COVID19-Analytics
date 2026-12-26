@@ -1,0 +1,9 @@
+{
+  "variables": [
+    "ncovidconf_mean",
+    "employment_rate_all"
+  ],
+  "pearson_r": -0.6095429022805319,
+  "n_quarters": 24,
+  "interpretation": "Descriptive association only; not causal."
+}

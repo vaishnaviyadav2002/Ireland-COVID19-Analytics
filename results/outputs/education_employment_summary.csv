@@ -1,0 +1,6 @@
+education_label,count,mean,median
+Less than primary (Level 0),0,,
+Level of education - not stated,31,71.1741935483871,71.1
+Primary and lower secondary education (Levels 1-2),31,54.08387096774193,54.8
+Tertiary education (Levels 5-8),31,86.16774193548386,87.1
+Upper secondary and post-secondary non-tertiary education (Levels 3 and 4),31,72.88387096774194,74.2

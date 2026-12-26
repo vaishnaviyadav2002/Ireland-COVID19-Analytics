@@ -1,0 +1,212 @@
+{
+  "descriptive_historical": {
+    "ncovidconf": {
+      "count": 2067.0,
+      "mean": 29.878567972907597,
+      "median": 15.0,
+      "min": 0.0,
+      "max": 221.0
+    },
+    "ndischcovidconf": {
+      "count": 2056.0,
+      "mean": 1.7641050583657587,
+      "median": 1.0,
+      "min": 0.0,
+      "max": 15.0
+    },
+    "adcconf": {
+      "count": 2067.0,
+      "mean": 2.2926947266569906,
+      "median": 1.0,
+      "min": 0.0,
+      "max": 25.0
+    }
+  },
+  "county_comparison": {
+    "highest_county": "Dublin",
+    "highest_cumulative_cases": 512494.0,
+    "lowest_county": "Leitrim",
+    "lowest_cumulative_cases": 10755.0
+  },
+  "top_10_counties": [
+    {
+      "countyname": "Dublin",
+      "confirmed_covid_19_cases_cumulative": 512494,
+      "cases_per_1000": 380.3693002384665
+    },
+    {
+      "countyname": "Cork",
+      "confirmed_covid_19_cases_cumulative": 175960,
+      "cases_per_1000": 324.1303594980732
+    },
+    {
+      "countyname": "Galway",
+      "confirmed_covid_19_cases_cumulative": 93061,
+      "cases_per_1000": 360.62048066713686
+    },
+    {
+      "countyname": "Kildare",
+      "confirmed_covid_19_cases_cumulative": 85501,
+      "cases_per_1000": 384.26724912810556
+    },
+    {
+      "countyname": "Limerick",
+      "confirmed_covid_19_cases_cumulative": 74276,
+      "cases_per_1000": 381.0999543353224
+    },
+    {
+      "countyname": "Meath",
+      "confirmed_covid_19_cases_cumulative": 71492,
+      "cases_per_1000": 366.54293390209386
+    },
+    {
+      "countyname": "Donegal",
+      "confirmed_covid_19_cases_cumulative": 62321,
+      "cases_per_1000": 391.48324036383735
+    },
+    {
+      "countyname": "Tipperary",
+      "confirmed_covid_19_cases_cumulative": 55240,
+      "cases_per_1000": 346.2172444266169
+    },
+    {
+      "countyname": "Louth",
+      "confirmed_covid_19_cases_cumulative": 54827,
+      "cases_per_1000": 425.3980323391577
+    },
+    {
+      "countyname": "Wexford",
+      "confirmed_covid_19_cases_cumulative": 47283,
+      "cases_per_1000": 315.8052924753877
+    }
+  ],
+  "gender_comparison": [
+    {
+      "sex": "Male",
+      "mean_employment_rate": 82.65161290322581,
+      "median_employment_rate": 84.1
+    },
+    {
+      "sex": "Female",
+      "mean_employment_rate": 72.1,
+      "median_employment_rate": 73.2
+    }
+  ],
+  "age_summary": [
+    {
+      "age_group_label": "20 - 24 years",
+      "count": 31,
+      "mean": 66.20967741935483,
+      "median": 68.5
+    },
+    {
+      "age_group_label": "25 - 29 years",
+      "count": 31,
+      "mean": 80.36451612903227,
+      "median": 81.2
+    },
+    {
+      "age_group_label": "30 - 34 years",
+      "count": 31,
+      "mean": 82.43548387096774,
+      "median": 83.6
+    },
+    {
+      "age_group_label": "35 - 39 years",
+      "count": 31,
+      "mean": 82.70645161290322,
+      "median": 83.1
+    },
+    {
+      "age_group_label": "40 - 44 years",
+      "count": 31,
+      "mean": 83.26451612903226,
+      "median": 84.2
+    },
+    {
+      "age_group_label": "45 - 49 years",
+      "count": 31,
+      "mean": 83.21612903225805,
+      "median": 84.0
+    },
+    {
+      "age_group_label": "50 - 54 years",
+      "count": 31,
+      "mean": 79.76129032258065,
+      "median": 80.8
+    },
+    {
+      "age_group_label": "55 - 59 years",
+      "count": 31,
+      "mean": 73.36129032258064,
+      "median": 74.9
+    },
+    {
+      "age_group_label": "60 - 64 years",
+      "count": 31,
+      "mean": 57.29032258064516,
+      "median": 58.9
+    }
+  ],
+  "age_aggregate_summary": [
+    {
+      "age_group_label": "25 - 54 years",
+      "count": 31,
+      "mean": 82.06451612903226,
+      "median": 83.1
+    }
+  ],
+  "education_summary": [
+    {
+      "education_label": "Less than primary (Level 0)",
+      "count": 0,
+      "mean": null,
+      "median": null
+    },
+    {
+      "education_label": "Level of education - not stated",
+      "count": 31,
+      "mean": 71.1741935483871,
+      "median": 71.1
+    },
+    {
+      "education_label": "Primary and lower secondary education (Levels 1-2)",
+      "count": 31,
+      "mean": 54.08387096774193,
+      "median": 54.8
+    },
+    {
+      "education_label": "Tertiary education (Levels 5-8)",
+      "count": 31,
+      "mean": 86.16774193548386,
+      "median": 87.1
+    },
+    {
+      "education_label": "Upper secondary and post-secondary non-tertiary education (Levels 3 and 4)",
+      "count": 31,
+      "mean": 72.88387096774194,
+      "median": 74.2
+    }
+  ],
+  "employment_period_summary": [
+    {
+      "period": "Pandemic",
+      "count": 8,
+      "mean": 73.475,
+      "median": 73.35
+    },
+    {
+      "period": "Post-pandemic",
+      "count": 19,
+      "mean": 79.4421052631579,
+      "median": 79.4
+    },
+    {
+      "period": "Pre-pandemic",
+      "count": 4,
+      "mean": 74.9,
+      "median": 74.80000000000001
+    }
+  ],
+  "quarterly_employment_correlation": -0.6095429022805319
+}
