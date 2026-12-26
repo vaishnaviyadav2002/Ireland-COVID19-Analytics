@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.py[cod]
+.venv/
+results/*.sqlite
+results/*.sqlite-*
+.pytest_cache/
+.DS_Store
+.vscode/
